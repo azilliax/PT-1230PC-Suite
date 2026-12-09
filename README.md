@@ -76,16 +76,8 @@ PT1230PCSuite/
 
 The label is rendered to a 1-bit bitmap at the printer's 180 dpi. That one bitmap drives both the preview and the print. The bitmap is then sent column by column using the printer's raster command set over a USB bulk pipe, opened with IOKit. See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) for details.
 
-## Contributing / future work
-
-See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) for how to build, debug and extend the app, including how to edit the help text. A list of possible next steps is there too.
-
 ## Credits
 
 The printer protocol details are based on the open-source **ptouch-print** project by Dominic Radermacher (GPL-3.0) and on the manufacturer's published raster command references. PT-1230PC Suite is a separate implementation and contains no code from ptouch-print. Full credits are in **[CREDITS.md](CREDITS.md)**.
 
 PT-1230PC Suite is an independent project. It is not affiliated with or endorsed by the printer's manufacturer. Product names are used only to identify compatible hardware; see [CREDITS.md](CREDITS.md#trademarks).
-
-## License
-
-No license has been chosen yet. Until a `LICENSE` file is added, all rights are reserved by the author(s). If you plan to publish this repository, add a license (for example MIT or Apache-2.0). Before publishing, also read the note about the app icon in [CREDITS.md](CREDITS.md#app-icon).
