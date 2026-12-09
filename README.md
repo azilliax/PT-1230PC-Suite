@@ -24,6 +24,7 @@ The PT-1230PC only ever had Windows software and has no Mac driver. PT-1230PC Su
 ## Requirements
 
 | | |
+|---|---|
 | macOS | 13 Ventura or later (Apple Silicon or Intel) |
 | Build tools | Xcode **or** just the Command Line Tools (`xcode-select --install`) |
 | Printer | PT-1230PC, connected by USB, mode switch set to **E** |
