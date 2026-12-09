@@ -52,18 +52,6 @@ Brother publishes "Software Developer's Manual – Raster Command Reference" doc
 
 Apple's *USB Device Interface Guide* and the `IOUSBLib.h` header describe the IOKit user-client calls used in `printer_usb.c`.
 
-## App icon
-
-`Resources/AppIcon.icns` and `Resources/AppIcon.png` were made from a **product photograph of the PT-1230PC**:
-
-- the background was removed
-- the manufacturer's logos and product markings were painted out, so the printer looks like a generic label printer: the "brother" logo on the cutter panel, the "P-touch 1230PC" script on the front, and the tape-size markings by the window
-- the printer was placed on a blue rounded-square tile
-
-The photograph itself is not original to this project. Its copyright belongs to its photographer or publisher (probably the manufacturer or a retailer), and editing it doesn't change that. It also still shows the printer's product design.
-
-This is fine for personal use. **Before publishing this repository or distributing the app publicly, replace the icon with original artwork.** Simply drop a new 1024 × 1024 PNG into `Resources/` and regenerate `AppIcon.icns`, as described in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md#app-icon).
-
 ## Trademarks
 
 Brother, P-touch and TZe are trademarks or registered trademarks of Brother Industries, Ltd. macOS, SwiftUI and SF Symbols are trademarks of Apple Inc. This project is independent. It is not affiliated with, sponsored by or endorsed by Brother or Apple, and the trademarks are used here only to name the hardware it works with.
