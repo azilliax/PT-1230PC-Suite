@@ -4,7 +4,8 @@ A native macOS app for designing and printing labels on the **PT-1230PC** USB la
 
 The PT-1230PC only ever had Windows software and has no Mac driver. PT-1230PC Suite talks to the printer directly over USB, so it needs no driver, no CUPS printer queue, no libusb and no Homebrew. It uses only frameworks that ship with macOS.
 
-> **Status:** early development (0.2.0). It was developed against the macOS 27.2 SDK using the Command Line Tools on Apple Silicon. Treat printing on real hardware as still being tested. See [CHANGELOG.md](CHANGELOG.md).
+> **Status:** early development (0.2.0). It was developed against the macOS 27.2 SDK using the Command Line Tools on Apple Silicon. Treat printing on real hardware as still being tested. See [CHANGELOG.md](CHANGELOG.md). Yes, this is something that was vibe coded using a set of AI tools to assist with the process of building it. If you aren't a fan of this then please feel free to move on and find some other solution.
+
 
 ## Features
 
