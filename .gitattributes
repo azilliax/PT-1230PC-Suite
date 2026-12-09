@@ -1,0 +1,9 @@
+# Normalise line endings for text files
+* text=auto eol=lf
+
+# Binary assets
+*.icns binary
+*.png  binary
+
+# Shell scripts must keep LF endings to run
+*.sh   text eol=lf

@@ -1,0 +1,22 @@
+# Swift Package Manager build output
+.build/
+.swiftpm/
+Package.resolved
+
+# App bundle produced by build-app.sh
+build/
+
+# Xcode (if the package is opened in Xcode)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
